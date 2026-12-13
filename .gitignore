@@ -1,0 +1,17 @@
+# Datasets (download separately, see README)
+*.csv
+*.zip
+data/
+Dataset/
+# Saved models and outputs
+*.pkl
+*.h5
+*.keras
+output/
+Results/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
